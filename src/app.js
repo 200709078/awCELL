@@ -6121,7 +6121,7 @@ function setToolbarMenuOpen(open) {
     if (!open) toolbarGroups.filter(isInToolbarMenu).forEach((group) => setToolbarGroupOpen(group, false));
     toolbarMenu.hidden = !open;
     toolbarMenuBtn.setAttribute("aria-expanded", String(open));
-    const label = open ? "Menüyü kapat" : "Menüyü aç";
+    const label = open ? "Menüyü Kapat" : "Menüyü Aç";
     toolbarMenuBtn.title = label;
     toolbarMenuBtn.setAttribute("aria-label", label);
     const icon = toolbarMenuBtn.querySelector("svg");

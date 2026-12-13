@@ -59,7 +59,7 @@ Kullanıcı: "Bu menü sistemini awPDF ve drAW kardeşlerde de uygulayabileceği
 çekebilmek için." Kurallar beş projenin yol haritasında aynıdır; birinde değişirse ötekiler de güncellenir.
 
 1. **Taşma menüsü ☰ / ✕:** Sığmayan düğmeler sondan başlayarak ☰ menüsüne geçer. Menü açıkken düğme ✕ olur, adı
-   "Menüyü aç" / "Menüyü kapat" diye değişir. "⋯" ve kaydırma okları kullanılmaz. Pencere boyutu değişince yeniden
+   "Menüyü Aç" / "Menüyü Kapat" diye değişir. "⋯" ve kaydırma okları kullanılmaz. Pencere boyutu değişince yeniden
    hesaplanır. Örnek uygulama: awPDF `src/ui/toolbar.ts` (`mountOverflowMenu`).
 2. **Kapanma:** ✕, dışarıya dokunma, Esc, Android geri düğmesi, menüden bir iş seçme. İstisna: art arda seçim
    yapılan gruplar (awCELL'de Yazı) iş seçilince açık kalır.
@@ -413,3 +413,8 @@ imzalı AAB ve sürüm notu `~/Belgeler/Play/awCELL/1.1.5/` (aynı günün önce
 yüklemeyi kullanıcı yapar). Site SQL'i: `~/Masaüstü/madematik_projelerim_2026-11-18.sql` (awDOC proje sayfası dahil,
 yerelde iki kez denendi). Web sürümü bu küçük masaüstü düzeltmesi için yeniden yüklenmedi.
 
+**Eşitleme (2026-12-13, kullanıcı isteği; sonraki sürümlerde yayınlanır):** Beş uygulamada (awCELL, drAW2D, drAW3D, awDOC,
+awPDF) ☰ düğmesinin adı aynı: kapalıyken **"Menüyü Aç"**, açıkken **"Menüyü Kapat"** (ipucu ve ekran okuyucu; önce awCELL
+"Menüyü aç/kapat", drAW2D, drAW3D ve awPDF "Diğer Araçlar" diyordu). Araç çubuğu ve menü düğmelerinin üstüne gelince
+grileşmesi yalnız fareyle olur (`@media (hover: hover)`): dokunmatikte dokunulan düğme gri kalıyordu. drAW'da ☰ hâlâ
+"Diğer Araçlar" (kullanıcı drAW'ı bu eşitlemenin dışında tuttu).

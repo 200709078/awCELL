@@ -360,9 +360,12 @@ body.formula-hidden #app-shell {
   cursor: pointer;
 }
 
-.icon-btn:hover {
-  background: #f1f3f4;
-  border-color: #e0e3e7;
+/* Only where a pointer hovers: on a touch screen the grey stayed after a tap (the family's toolbars, 2026-12-13). */
+@media (hover: hover) {
+  .icon-btn:hover {
+    background: #f1f3f4;
+    border-color: #e0e3e7;
+  }
 }
 
 .icon-btn:active {
@@ -379,9 +382,12 @@ body.formula-hidden #app-shell {
   opacity: 0.42;
 }
 
-.icon-btn:disabled:hover {
-  background: transparent;
-  border-color: transparent;
+/* Only where a pointer hovers: on a touch screen the grey stayed after a tap (the family's toolbars, 2026-12-13). */
+@media (hover: hover) {
+  .icon-btn:disabled:hover {
+    background: transparent;
+    border-color: transparent;
+  }
 }
 
 .icon-btn img {
@@ -730,8 +736,11 @@ body.formula-hidden #app-shell {
   cursor: pointer;
 }
 
-.tb-color-action:hover {
-  background: #f1f3f4;
+/* Only where a pointer hovers: on a touch screen the grey stayed after a tap (the family's toolbars, 2026-12-13). */
+@media (hover: hover) {
+  .tb-color-action:hover {
+    background: #f1f3f4;
+  }
 }
 
 .tb-color-action.selected {
@@ -942,9 +951,12 @@ body.formula-hidden #app-shell {
   cursor: default;
 }
 
-.toolbar-menu button:hover {
-  background: #f1f3f4;
-  border-color: #e0e3e7;
+/* Only where a pointer hovers: on a touch screen the grey stayed after a tap (the family's toolbars, 2026-12-13). */
+@media (hover: hover) {
+  .toolbar-menu button:hover {
+    background: #f1f3f4;
+    border-color: #e0e3e7;
+  }
 }
 
 .toolbar-menu img {
