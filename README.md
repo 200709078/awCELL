@@ -160,3 +160,7 @@ awCELL/
 ├── docs/yol-haritasi.md  # İstekler ve planlar
 └── scripts/              # deploy-ftp.mjs (web yayını), release-assets.mjs, icons.sh, Electron başlatma
 ```
+
+## Lisans
+
+[MIT](LICENSE).

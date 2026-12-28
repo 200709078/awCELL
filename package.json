@@ -46,9 +46,11 @@
     "files": [
       "dist/**/*",
       "electron/**/*",
-      "package.json"
+      "package.json",
+      "!node_modules/@capacitor/**"
     ],
     "asar": true,
+    "afterPack": "scripts/after-pack-linux.cjs",
     "linux": {
       "target": [
         "AppImage",
@@ -80,7 +82,24 @@
       ]
     },
     "deb": {
-      "packageCategory": "education"
+      "packageCategory": "education",
+      "depends": [
+        "libgtk-3-0",
+        "libnotify4",
+        "libnss3",
+        "libxss1",
+        "libxtst6",
+        "xdg-utils",
+        "libatspi2.0-0",
+        "libuuid1",
+        "libsecret-1-0",
+        "libc6"
+      ],
+      "fpm": [
+        "--description",
+        "Elektronik tablo uygulaması\nawCELL, bilgisayarda, tablette, telefonda ve sınıftaki akıllı tahtada\nrahatça kullanılmak için tasarlanmış sade bir elektronik tablo uygulamasıdır.\n\nTürkçe formüller (TOPLA, ORTALAMA, EĞER, DÜŞEYARA… 60'a yakın işlev),\ngrafikler, biçimlendirme, Türkçe alfabeye göre sıralama, filtre, bul ve\ndeğiştir, satır ve sütun dondurma, birden çok sayfa. .xlsx, .ods ve .csv\ndosyalarını açar; .xlsx, .ods, .csv ve PDF olarak kaydeder.\n\nReklam yoktur, hesap istemez, hiçbir veri toplamaz. Android sürümü Google\nPlay'de, web sürümü madematik.com/awCELL adresinde yayındadır.",
+        "build/linux/copyright=/usr/share/doc/awcell/copyright"
+      ]
     },
     "win": {
       "target": "nsis",
