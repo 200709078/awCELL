@@ -69,6 +69,12 @@ awCELL ücretsizdir. Öneri ve sorunlar için: destek@madematik.com
 
 Play Console'da sürüm oluşturulurken `<tr-TR>` ile `</tr-TR>` arasına yazılır. En yenisi üstte.
 
+### 1.1.6
+
+<!-- not-1.1.6 -->
+Bilgisayar sürümünün Linux (Pardus) kurulum paketi Debian kurallarına uyduruldu, uygulama dosyalarının izinleri düzeltildi. Telefonda görünen bir değişiklik yok.
+<!-- /not-1.1.6 -->
+
 ### 1.1.5
 
 1.1.4 Play'e yüklenmeden yerine geçti (aynı yenilikler; ek düzeltme yalnız bilgisayar sürümünde).

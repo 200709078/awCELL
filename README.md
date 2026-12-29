@@ -25,7 +25,7 @@ sudo apt remove awcell                      # kaldırır
 sudo apt purge awcell                       # kaldırır, paket ayarlarıyla birlikte
 ```
 
-Paketin adı ve komutu `awcell`; uygulama menüde **Ofis** altında çıkar. Program `/opt/awCELL`
+Paketin adı ve komutu `awcell`; uygulama menüde **Ofis** ve **Eğitim** altında çıkar. Program `/opt/awCELL`
 klasörüne kurulur. Yeni sürüm, eskisinin üstüne aynı komutla kurulur.
 
 Ayarlar ve uygulamanın kendi kayıtları (son açılan dosyalar gibi) her kullanıcının `~/.config/awCELL`

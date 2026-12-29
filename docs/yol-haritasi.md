@@ -448,3 +448,20 @@ awPDF) ☰ düğmesinin adı aynı: kapalıyken **"Menüyü Aç"**, açıkken **
 "Menüyü aç/kapat", drAW2D, drAW3D ve awPDF "Diğer Araçlar" diyordu). Araç çubuğu ve menü düğmelerinin üstüne gelince
 grileşmesi yalnız fareyle olur (`@media (hover: hover)`): dokunmatikte dokunulan düğme gri kalıyordu. drAW'da ☰ hâlâ
 "Diğer Araçlar" (kullanıcı drAW'ı bu eşitlemenin dışında tuttu).
+
+## Pardus Yazılım Merkezi başvurusu (2026-12-29)
+
+Kullanıcı: "evet hazırla, sürümleri de çıkar. her yerde de yayınla. her birinin pardusa gönderme mesajlarını da hazırla
+göreyim. benden onay almadan pardusa gönderme." drAW'ın başvurusu 2026-12-29'da webden gönderildi (ayrıntılar drAW'ın
+yol haritasında); bu uygulamanınki hazır, **kullanıcı onayı olmadan gönderilmez.**
+
+- README: indirme bağlantıları (Google Play, web dahil) ve "Pardus'ta kurulum ve kaldırma" bölümü eklendi.
+- Paket: awCELL 1.1.6 çıktı (GitHub, web, USB, Play incelemede, Projelerim SQL'i). GitHub deb'inde izinler 0755/0644, Türkçe açıklama, telif dosyası var; lintian'da yalnız
+  `dir-or-file-in-opt` ve `embedded-library` kaldı (kullanıcı kararıyla kalıyor).
+- Kaldırma denemesi (bu bilgisayarda): `apt remove awcell` ve `apt purge awcell` programı, komutu ve menü kaydını siler;
+  `~/.config/awCELL` yerinde kalır; son sürüm temiz kuruldu, yazılabilir dosya yok, `.desktop` geçerli.
+- Küçük bulgu: `.desktop` dosyasında `application/x-awcell` MimeType'ı iki kez yazılı (`desktop-file-validate` uyarısı, zararsız); bir sonraki sürümde düzeltilebilir.
+- Öneri formu (apps.pardus.org.tr/suggestapp, webden): Uygulama Adı awCELL; Web Sitesi madematik.com; Adınız Adem VAROL;
+  E-Posta ademvarol@madematik.com (telefon formda yok, yazılmaz). "Neden" taslağı (440 karakter, sınır 500;
+  drAW'ın onaylanan metniyle aynı kalıpta, kullanıcıya gösterilecek):
+  "awCELL, ücretsiz ve açık kaynaklı (MIT) bir elektronik tablo uygulamasıdır; Excel (.xlsx) ve LibreOffice (.ods) dosyalarını açıp kaydetme, Türkçe işlev adlarıyla formüller, grafikler, Türkçe alfabe sırasıyla sıralama ve büyük tablolar gibi özellikler sunar. Reklam ve veri toplama yoktur. Android sürümü Google Play'de, web sürümü madematik.com/awCELL adresinde yayınlanmıştır. Kaynak kodu ve deb paketi: https://github.com/200709078/awCELL"
