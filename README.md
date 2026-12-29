@@ -5,6 +5,32 @@ dosyalarını açar ve kaydeder; internet kesildiğinde de son açılan sürüm 
 
 **mADEMatik Solutions** — [madematik.com](https://www.madematik.com)
 
+## İndir
+
+Uygulamanın son sürümü (bağlantılar her zaman en yeni sürümü indirir):
+
+- **Linux DEB (Pardus, Debian, Ubuntu):** [awCELL-linux-amd64.deb](https://github.com/200709078/awCELL/releases/latest/download/awCELL-linux-amd64.deb)
+- **Linux AppImage:** [awCELL-linux-x86_64.AppImage](https://github.com/200709078/awCELL/releases/latest/download/awCELL-linux-x86_64.AppImage)
+- **Windows 10/11 (64-bit):** [awCELL-win-x64.exe](https://github.com/200709078/awCELL/releases/latest/download/awCELL-win-x64.exe)
+- **Android:** [Google Play](https://play.google.com/store/apps/details?id=com.madematik.awcell) ya da [awCELL-android.apk](https://github.com/200709078/awCELL/releases/latest/download/awCELL-android.apk)
+- **Web:** [madematik.com/awCELL](https://madematik.com/awCELL/) (kurulum gerektirmez)
+
+Bütün sürümler, sürüm notları ve SHA-256 değerleri: [Releases](https://github.com/200709078/awCELL/releases).
+
+## Pardus'ta kurulum ve kaldırma
+
+```bash
+sudo apt install ./awCELL-linux-amd64.deb   # kurar; bağımlılıkları depodan tamamlar
+sudo apt remove awcell                      # kaldırır
+sudo apt purge awcell                       # kaldırır, paket ayarlarıyla birlikte
+```
+
+Paketin adı ve komutu `awcell`; uygulama menüde **Ofis** altında çıkar. Program `/opt/awCELL`
+klasörüne kurulur. Yeni sürüm, eskisinin üstüne aynı komutla kurulur.
+
+Ayarlar ve uygulamanın kendi kayıtları (son açılan dosyalar gibi) her kullanıcının `~/.config/awCELL`
+klasöründe tutulur; paketi kaldırmak bunları silmez. Kaydettiğiniz tablolar (`.awc`, `.xlsx`…) kaydettiğiniz yerde kalır.
+
 ## Özellikler
 
 - **Formüller**: güvenli, kendi ayrıştırıcısı olan formül motoru (JavaScript kodu çalıştırmaz).
@@ -119,7 +145,7 @@ yazdırma hizmetiyle. Deneme kopyası (`com.madematik.awcell.deneme`, "awCELL De
 npm run android:debug   # android/app/build/outputs/apk/debug/app-debug.apk
 ```
 
-Google Play yol haritasında (`docs/yol-haritasi.md`).
+Google Play'de yayında: [awCELL](https://play.google.com/store/apps/details?id=com.madematik.awcell).
 
 ## Yayınlama
 
